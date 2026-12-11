@@ -6,7 +6,7 @@ Instructions for AI coding agents working with this repository or with talperetz
 
 The public agent kit for [talperetz.ai](https://talperetz.ai), Tal Peretz's blog. It holds no site code. It contains:
 
-- `skills/read-blog/SKILL.md`: an agent skill for listing and reading the posts
+- `skills/`: three agent skills (`read-blog`, `search-blog`, `connect-blog-mcp`)
 - `mcp.json`: the blog's two MCP servers (posts and docs)
 - `plugin.json`: an Agent Plugins manifest bundling the above
 - `index.mjs` and `bin/talperetz-blog.mjs`: a zero-dependency JavaScript client and CLI
@@ -27,5 +27,5 @@ Everything is read-only and needs no key. Cite a post by its `url`, not its API 
 - `node --test` runs the tests. They call the live site, so they need network access.
 - `node bin/talperetz-blog.mjs list` is the quickest manual check.
 - The client talks only to `https://talperetz.ai`. Do not add other hosts, telemetry or write operations.
-- `skills/read-blog/SKILL.md` mirrors the copy served at `https://talperetz.ai/.well-known/agent-skills/read-blog/SKILL.md`. Change both together.
+- Each `skills/<name>/SKILL.md` mirrors the copy served under `https://talperetz.ai/.well-known/agent-skills/`. Change both together.
 - Keep the version in `package.json` and `plugin.json` the same.

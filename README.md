@@ -21,13 +21,19 @@ const posts = await listPosts();
 const post = await getPost(posts[0].slug);
 ```
 
-## Agent skill
+## Agent skills
 
 ```bash
 npx skills add talp101/talperetz-blog-agent-kit
 ```
 
-Installs `read-blog`, which tells an agent how to list and read the posts.
+Installs three skills:
+
+| Skill | Use it to |
+| --- | --- |
+| `read-blog` | List the posts and read one in full |
+| `search-blog` | Find which posts mention a topic |
+| `connect-blog-mcp` | Set up the blog's MCP servers in a client |
 
 ## MCP servers
 
