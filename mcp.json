@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "talperetz-blog": { "type": "streamable-http", "url": "https://talperetz.ai/api/mcp" },
+    "talperetz-blog-docs": { "type": "streamable-http", "url": "https://talperetz.ai/api/docs-mcp" }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "talperetz-blog",
+  "version": "1.0.0",
+  "description": "CLI and JavaScript client for Tal Peretz's blog (talperetz.ai): list, search and read the posts.",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": "./index.mjs",
+  "bin": { "talperetz-blog": "bin/talperetz-blog.mjs" },
+  "files": ["index.mjs", "bin", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "homepage": "https://talperetz.ai",
+  "repository": { "type": "git", "url": "git+https://github.com/talp101/talperetz-blog-agent-kit.git" },
+  "bugs": "https://github.com/talp101/talperetz-blog-agent-kit/issues",
+  "author": "Tal Peretz (https://talperetz.ai)",
+  "license": "MIT",
+  "keywords": ["talperetz", "blog", "cli", "sdk", "api-client"]
+}

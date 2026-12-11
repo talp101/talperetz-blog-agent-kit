@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "talperetz-blog",
+  "version": "1.0.0",
+  "description": "Read Tal Peretz's blog from an agent: a skill, two MCP servers and a small CLI.",
+  "author": { "name": "Tal Peretz", "url": "https://talperetz.ai" },
+  "homepage": "https://talperetz.ai/developers",
+  "repository": "https://github.com/talp101/talperetz-blog-agent-kit",
+  "license": "MIT",
+  "keywords": ["blog", "mcp", "agent-skills", "talperetz"]
+}
